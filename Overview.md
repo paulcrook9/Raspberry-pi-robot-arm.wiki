@@ -1,0 +1,1 @@
+The robot arm consists of a [Raspberry Pi 5 single board computer](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) coupled with a [Freenove robot arm](https://docs.freenove.com/projects/fnk0036/en/latest/), a USB game pad, an analogue audio output port and a power supply.
