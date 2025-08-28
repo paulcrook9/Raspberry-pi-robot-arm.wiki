@@ -1,5 +1,5 @@
 # [Overview](../wiki/Overview)
-# Getting started
+# [Getting started](../wiki/Getting started)
 # Features
 # Troubleshooting
 # Technical details
