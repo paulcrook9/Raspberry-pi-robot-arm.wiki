@@ -17,7 +17,13 @@ The application is written in Python. The complete code base and the associated 
 The top level module 'gamepadMoveClassAudio.py' is invoked from a Bash script 'start_robotarm.sh' which needs to be run by the user when the system is activated. The application will continue to execute until terminated via Control-C keystroke.
 
 # Access
-## Remote
+The system can be accessed in 2 ways:
+* Headless - no keyboard, monitor or mouse connected to the Raspberry Pi
+* Direct - keyboard, monitor and mouse connected to the Raspberry Pi
+
+It will initially be necessary to operate the board in Direct mode so the wifi network can be configured.
+## Headless
+
 ### Secure shell
 ### Virtual network connection
 ### Raspberry Pi connect
