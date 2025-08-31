@@ -14,7 +14,7 @@ The robot arm itself has 3 axes of movement controlled by stepper motors and opt
 # Software
 The application is written in Python. The complete code base and the associated virtual environment is included in this repository.
 
-The top level module 'gamepadClassAudio.py'
+The top level module 'gamepadMoveClassAudio.py' is invoked from a Bash script '
 
 # Access
 ## Remote
