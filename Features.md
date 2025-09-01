@@ -23,7 +23,10 @@ The system can be accessed in 2 ways:
 
 It will initially be necessary to operate the board in Direct mode so the wifi network can be configured.
 ## Headless
-
+To remotely control your Raspberry Pi from another device on your local network, use one of the following services:
+* Secure shell (SSH)
+* Virtual network connection (VNC)
+* Raspberry Pi connect
 ### Secure shell
 ### Virtual network connection
 ### Raspberry Pi connect
