@@ -83,6 +83,9 @@ To terminate the application type CNTRL-C in the terminal window.
 The Raspberry Pi can be utilised as a general purpose network connected computer. This can be accomplished either by desktop sharing via VNC or Pi Connect. Alternatively, you can directly connect a monitor, keyboard and mouse, as detailed above. It should be noted however, that if you are using resource intensive applications such as the Chromium browser, the remote desktop methods can be a little slow and direct access is probably preferred.
 
 ## Internet access
+To enable network access, it is necessary to either directly connect an Ethernet cable from your local router to the Raspberry Pi or configure the local wifi credentials. Prior to establishing a network connection it will not be possible to access the board via any of the remote access methods detailed above, (ssh, VNC or Pi Connect).
+The Raspberry Pi has a firewall enabled with certain ports left open to facilitate remote access with a static IP address.
+
 ## Applications
 ### Installed
 ### How to install other applications
