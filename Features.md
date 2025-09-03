@@ -87,6 +87,10 @@ To enable network access, it is necessary to either directly connect an Ethernet
 The Raspberry Pi has a firewall enabled with certain ports left open to facilitate remote access with a static IP address.
 
 ## Applications
-### Installed
-### How to install other applications
+Beyond the robot arm application, a number of general purpose applications have been installed on the Raspberry Pi and can be accessed from the start menu at the top right of the desktop. These applications include:
+* Visual Studio Code (IDE)
+* Chromium web browser
+* VLC media player
+
+If you wish to install further applications, click on the 'Pi-Apps' icon on the desktop. This will provide a categorised list of available applications.
 
