@@ -1,6 +1,6 @@
 # [Overview](../wiki/Overview)
 # [Getting started](../wiki/Getting-started)
-# Features
+# [Features](../wiki/Features)
 # Troubleshooting
 # Technical details
 # Change log
