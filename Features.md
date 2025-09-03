@@ -56,6 +56,13 @@ To connect to the Raspberry Pi, you’ll need the following:
 * the username and password
 
 ### Raspberry Pi connect
+You can access the Raspberry Pi remotely from a browser on another device using Raspberry Pi Connect. Connect handles configuration automatically, so you don’t have to find your Raspberry Pi’s local IP address, your network’s public IP address, or modify your local network firewall to enable external access.
+
+Connect includes the ability to screen share.
+
+For more information, see [the Connect documentation](https://www.raspberrypi.com/documentation/services/connect.html).
+
+
 ## Direct
 # Starting and terminating the robot arm application code
 # Utilising the Raspberry Pi as a general purpose computer
