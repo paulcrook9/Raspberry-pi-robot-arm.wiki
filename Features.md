@@ -66,12 +66,19 @@ For more information, see [the Connect documentation](https://www.raspberrypi.co
 ## Direct
 
 It is possible to directly access the Raspberry Pi. In order to do this you will need:
-* a monitor connected to the hdmi port of the Raspberry Pi
+* a monitor connected to the HDMI port of the Raspberry Pi
 * a mouse connected to a USB port of the Raspberry Pi
 * a keyboard connected to a USB port of the Raspberry Pi
 * the username and password
 
 # Starting and terminating the robot arm application code
+
+Access the Raspberry Pi either remotely or directly utilising one of the methods detailed above. From a terminal window enter the following command: './start_robotarm.sh'
+
+Audio instructions will then be provided to the user and, following this, the user will be able to control movement of the robot arm using the gamepad.
+
+To terminate the application type CNTRL-C in the terminal window.
+
 # Utilising the Raspberry Pi as a general purpose computer
 ## Internet access
 ## Applications
