@@ -64,6 +64,13 @@ For more information, see [the Connect documentation](https://www.raspberrypi.co
 
 
 ## Direct
+
+It is possible to directly access the Raspberry Pi. In order to do this you will need:
+* a monitor connected to the hdmi port of the Raspberry Pi
+* a mouse connected to a USB port of the Raspberry Pi
+* a keyboard connected to a USB port of the Raspberry Pi
+* the username and password
+
 # Starting and terminating the robot arm application code
 # Utilising the Raspberry Pi as a general purpose computer
 ## Internet access
