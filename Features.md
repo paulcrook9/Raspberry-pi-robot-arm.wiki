@@ -80,6 +80,8 @@ Audio instructions will then be provided to the user and, following this, the us
 To terminate the application type CNTRL-C in the terminal window.
 
 # Utilising the Raspberry Pi as a general purpose computer
+The Raspberry Pi can be utilised as a general purpose network connected computer. This can be accomplished either by desktop sharing via VNC or Pi Connect. Alternatively, you can directly connect a monitor, keyboard and mouse, as detailed above. It should be noted however, that if you are using resource intensive applications such as the Chromium browser, the remote desktop methods can be a little slow and direct access is probably preferred.
+
 ## Internet access
 ## Applications
 ### Installed
