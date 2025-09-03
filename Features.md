@@ -42,6 +42,19 @@ _username@ip address ~$_
 
 You are now connected to the Raspberry Pi remotely, and can execute commands.
 ### Virtual network connection
+Sometimes it is not convenient to physically work with a device. Virtual Network Computing (VNC) allows you to control the desktop of one device from another.
+
+VNC relies upon a client and a server. The client runs on a device you can physically interact with, such as a personal laptop, desktop, tablet, or phone. The server runs on your Raspberry Pi. When you use VNC, the client transmits keyboard and mouse events to the server. The server executes those events on your Raspberry Pi, and returns screen updates to the client.
+
+The VNC client displays the desktop of your Raspberry Pi in a window. You can interact with the desktop as though you were working on the Raspberry Pi itself.
+
+Raspberry Pi OS includes [wayvnc](https://github.com/any1/wayvnc). This provides a VNC server that has been enabled on the Raspberry Pi.
+
+To connect to the Raspberry Pi, you’ll need the following:
+*  a device running the VNC client, connected to the same network. A suitable VNC client is [RealVNC](https://www.realvnc.com/en/connect/download/viewer/?lai_vid=nXvELWp3NimB5&lai_sr=0-4&lai_sl=l&lai_na=541511)
+* the hostname or IP address of the Raspberry Pi
+* the username and password
+
 ### Raspberry Pi connect
 ## Direct
 # Starting and terminating the robot arm application code
